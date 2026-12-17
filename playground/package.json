@@ -17,9 +17,9 @@
     "upgrade:dry": "npx @strapi/upgrade latest --dry"
   },
   "dependencies": {
-    "@strapi/plugin-cloud": "5.66.0",
-    "@strapi/plugin-users-permissions": "5.66.0",
-    "@strapi/strapi": "5.66.0",
+    "@strapi/plugin-cloud": "5.67.0",
+    "@strapi/plugin-users-permissions": "5.67.0",
+    "@strapi/strapi": "5.67.0",
     "better-sqlite3": "13.2.0",
     "fs-extra": "^11.0.0",
     "mime-types": "^3.0.0",
